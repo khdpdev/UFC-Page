@@ -1,0 +1,446 @@
+body {
+    margin: 0 auto;
+    padding: 0;
+    position: relative;
+}
+
+main {
+    width: 100%;
+    max-width: 100vw;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    display: flex;
+    height: 80px;
+    width: 60%;
+    justify-content: space-around;
+    align-items: center;
+    background: #fff;
+    position: fixed;
+    z-index: 1000;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.4);
+    top: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.list a {
+    text-decoration: none;
+    color: #1e1e1e;
+    font-family: 'Bebas Neue', Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    position: relative;
+    text-align: center;
+}
+
+.list a::after {
+    content: "";
+    display: inline-block;
+    width: 100%;
+    height: 0.2rem;
+    border-radius: 7px;
+    background-color: transparent;
+    position: absolute;
+    transform: translateX(-90%);
+    transition: transform 0.2s ease-in-out;
+    top: 20px;
+    z-index: 1000;
+}
+
+.list a:hover::after {
+    content: "";
+    display: inline-block;
+    width: 100%;
+    height: 0.2rem;
+    border-radius: 7px;
+    background-color: #f00;
+    position: absolute;
+    transform: translateX(-100%);
+    top: 20px;
+    z-index: 1000;
+}
+
+.list {
+    position: relative;
+}
+
+.logo {
+    max-height: 100px;
+    transform: scale(1);
+    transition: transform 0.4s ease;
+}
+
+.logo:hover {
+    transform: scale(1.1);
+}
+
+.list {
+    display: flex;
+    padding: 0;
+    gap: 30px;
+}
+
+.header-img {
+    padding: 280px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(https://s.secure.espncdn.com/stitcher/artwork/16x9.jpg?height=720&width=1280&cb=12&templateId=espn.core.dtc.large.16x9.1&source=https://artwork.espncdn.com/events/100186889/16x9/1280x720_20250703185815.jpg&showBadge=true&package=ESPN_PLUS_UFC_PPV_318);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    text-align: center;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.title {
+    font-size: 3rem;
+    line-height: 1;
+    text-shadow: 4px 2px 10px #000;
+}
+
+.separador {
+    border: none;
+    max-width: 100%;
+    height: 0.1rem;
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(255, 215, 0, 1), rgba(0, 0, 0, 0));
+}
+
+.acento {
+    color: rgba(255, 215, 0, 1);
+}
+
+.ufc {
+    background-color: #f00;
+    padding: 0 25px;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    color: #fff
+}
+
+p {
+    font-family: 'Roboto', sans-serif;
+    color: #fff
+}
+
+.subtitle {
+    font-size: 1.8rem;
+    font-style: italic;
+    text-shadow: 1.5px 2px 12px #000;
+    margin-bottom: 70px;
+}
+
+.btn-comprar {
+    background-color: hsl(360, 100%, 50%);
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.2rem;
+    padding: 0.6em 1.7em;
+    border: none;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-weight: 800;
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+.btn-comprar:hover {
+    background-color: hsl(360, 100%, 35%);
+    color: hsl(0, 0%, 85%);
+    cursor: pointer;
+}
+
+h2 {
+    font-size: 2.5rem;
+    display: inline;
+    position: relative;
+}
+
+h2::before {
+    content: "";
+    display: inline-block;
+    border-radius: 10px;
+    width: 10%;
+    height: 0.2rem;
+    position: absolute;
+    top: 45px;
+    background-color: rgba(255, 215, 0, 1);
+    transition: width 0.4s ease-in-out;
+}
+
+h2:hover::before {
+    width: 100%;
+}
+
+h3 {
+    font-size: 1.9rem;
+}
+
+.img {
+    max-width: 900px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1);
+    transition: transform 0.4s ease;
+}
+
+.img img:hover {
+    transform: scale(1.05);
+}
+
+.gradient {
+    background: linear-gradient(to right, #111, #f00);
+}
+
+.black {
+    background-color: #111;
+}
+
+.grey {
+    background-color: #1e1e1e;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 0;
+}
+
+.ufc-card {
+    background-color: #f00;
+    padding: 0 10px;
+    color: #fff
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 50px 0;
+}
+
+.card-info {
+    width: 380px;
+    background-color: #f1f1f1;
+    padding: 10px;
+    border: solid 2px #f00;
+    border-radius: 7px;
+    box-sizing: border-box;
+    box-shadow: 0px 0px 0px rgba(255, 255, 255, 0.2);
+    text-align: center;
+    transform: translateY(0);
+    transition: all 0.2s ease-in-out;
+}
+
+.card-info:hover {
+    border: solid 3px rgb(0, 255, 0);
+    box-shadow: 1px 4px 20px rgba(255, 255, 255, 0.2);
+    transform: translateY(-5%);
+    box-sizing: border-box;
+}
+
+.card-img1 {
+    background-image: url(https://imageio.forbes.com/specials-images/dam/imageserve/138274026/960x0.jpg?height=454&width=711&fit=bounds);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 220px;
+    background-position: center;
+}
+
+.card-img2 {
+    background-image: url(https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2019%2F0414%2Fr529039_2_1296x729_16%2D9.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 220px;
+}
+
+.card-img3 {
+    background-image: url(https://e01-xlk-ue-marca.uecdn.es/files/article_main_microformat_4_3/uploads/2025/07/15/6876405e4c21d.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 220px;
+}
+
+.card-info>h3,
+.card-info>p {
+    color: #000;
+    font-weight: 600;
+}
+
+.cta {
+    text-align: center;
+}
+
+.container.form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.container.form .check-text {
+    display: flex;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.8rem;
+    color: #fff;
+    max-width: 100%;
+    transform: translateX(-62%);
+}
+
+.container.form .checkbox {
+    display: inline;
+    width: auto;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0 0 15px 0;
+    font-family: 'Bebas Neue', Helvetica, sans-serif;
+    font-size: 1.5rem;
+    padding: 20px 0;
+    text-align: center;
+    width: 100%;
+}
+
+legend {
+    color: #fff;
+    margin-bottom: 7px;
+}
+
+.input::before {
+    content: "*";
+    font-size: 1.2rem;
+    color: #f00;
+    margin-right: 5px;
+}
+
+input {
+    width: 40%;
+    height: 30px;
+    font-family: 'Open Sans', Arial, 'san serif';
+    font-size: 1.1rem;
+    background-color: rgb(200, 200, 200);
+}
+
+.campo:focus {
+    outline: solid 2px rgb(0, 255, 0);
+}
+
+.campo:valid {
+    border-right: solid 6px rgb(0, 255, 0);
+}
+
+.campo:invalid {
+    border-right: solid 6px rgba(255, 0, 0, 1);
+}
+
+.separador.down {
+    margin: 0;
+    padding: 0;
+    height: 0.3rem;
+    background: linear-gradient(to right, rgba(255, 0, 0, 1), rgb(255, 215, 0), rgba(255, 0, 0, 1))
+}
+
+
+footer {
+    background-color: #111;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* Versión Tablet */
+
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        display: none;
+    }
+
+    .header-img {
+        background-size: cover;
+        background-position: center;
+        height: 100vh;
+        padding: 35px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .title {
+        font-size: 2rem;
+    }
+
+    .subtitle {
+        font-size: 1.5rem;
+    }
+
+    .container {
+        width: 90%;
+    }
+
+    .img {
+        display: flex;
+        justify-content: center;
+    }
+
+    img {
+        width: 600px;
+    }
+}
+
+/* Versión Móvil */
+
+@media screen and (max-width: 480px) {
+
+    .header-img {
+        background-size: cover;
+        background-position: center;
+        width: 100%;
+        min-height: 100vh;
+        padding: 10px;
+    }
+
+    h1 {
+        line-height: 1.3;
+        font-size: 2rem;
+    }
+
+    .subtitle {
+        font-size: 1.2rem;
+        margin-bottom: 30px;
+    }
+
+    .btn-comprar {
+        font-size: 1rem;
+    }
+
+    h2 {
+        font-size: 1.8rem;
+    }
+
+    img {
+        width: 100%;
+    }
+
+    .card-info:hover {
+        border: solid 2px #f00;
+    }
+}
